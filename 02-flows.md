@@ -309,4 +309,4 @@ ls -l /tmp/nifi/out/json
 ---
 **Далее:** [03. Troubleshooting →](03-troubleshooting.md) · [04. Справочник →](04-reference.md)
 
-[← Оглавление](README.md) · [01. Установка](01-setup.md) · [02. Потоки](02-flows.md) · [03. Troubleshooting](03-troubleshooting.md) · [04. Справочник](04-reference.md)
+[← Оглавление](README.md) · [01. Установка](01-setup.md) · [02. Потоки](02-flows.md) · [03. Troubleshooting](03-troubleshooting.md) · [04. Справочник](04-reference.md) · [05. Рецепты](05-recipes.md)
